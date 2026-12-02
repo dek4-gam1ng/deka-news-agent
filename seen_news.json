@@ -4,6 +4,7 @@
     "02765e9718a3997bf3c8c1cc5d148ae3a1b3af11ed2671e9ffe0e92beb6be2fe",
     "02dc25122dd5a890e5654a91b866566794d100850e810cadaae51749ef4296f4",
     "033baf3bc1249268a74b54f011c70c8ad658ebfe0275249a49b3b0dfb8e1f6bd",
+    "040fcf4b17400038402d4da04fee40b6db2af9e2d4def7cd7357116d246697e2",
     "08d75d4c5bb595bc3d0b16298b50a7447bef5eac8a2f0b342a96b47abfa58327",
     "096cfbcd74186d41da6267ef2ccb4443da2bd897c40ac96f67a956b25edea0ad",
     "0ab2425360db0bc2647996c54acce87b5d7ae3b7701324a77b94f7a60a8e33a9",
@@ -70,6 +71,7 @@
     "690e2d0104876bf37c9f9df561d1684fd782b51c7d140122e39f005e11e1a263",
     "6a63cd66047b5ba7ec409aa9f97baa16c58a61aef3e240d3943537da0e75c512",
     "6ac60865adbb38df6d2d4d384690363b364968deffa9bedb93e197ab82279c33",
+    "6fe2f1cf584fecd105811686bbde435c7dc23a30eab0c72bcaf0b9593a61be0a",
     "7458cf6ba406ff3031d27400b7c024161ac46615e29c690ee573e19280304722",
     "76eec7c782c027fc7674976eb8754c3c92237b8c3c08013f28f82a120e559a4c",
     "7800b5b1d7ab8ae8a6190b6ee1315e05e1e7bcf766c1181a29b29e83edb8f590",
@@ -176,6 +178,7 @@
     "TITLE:v3:244a501295410835ab2a00c653e0ce7da919a092c337e60c4501e0b3bdaf25b3",
     "TITLE:v3:29f6aedf76eca2bf643f967f430a3218f01a3b0b43e74474365bacabcabe22d3",
     "TITLE:v3:2ea131c4b48223f7a5bc3f6b344b977342fdd7cd3208b258c7d8acf2536dfb99",
+    "TITLE:v3:36826f8d3901ea5f14faeec14071dcd79264d77fb1993834e4d6f1d72664bbff",
     "TITLE:v3:3777c99666261d5ff3b8bec6373caf7bbbc3c06ba148cb4bc25fd9f92380c82c",
     "TITLE:v3:388a67f50b3c9bfa312290dc2c8b2dc8cdf2214cbae407753e81a162063e1692",
     "TITLE:v3:391f4d82304880de5009d0e944372c7974a0134b7cd700154080a9bc65219f5e",
@@ -233,6 +236,7 @@
     "TITLE:v3:a954e1083bf29bc08b2c34d10f131c65a92c1739a259a2a2bfd154866e8997a8",
     "TITLE:v3:ac1960a529e71e1d62955431ccd667e3b6296a102ed2d089a32951bbf300d8cf",
     "TITLE:v3:aefe7c1c47caafcceaa6bdbe50014a6e4ea07e4922a7b9fe1a011a370e465973",
+    "TITLE:v3:aff1a2f1f693b8fe9b1d593aa520755fc7ab683e5103d96081c9d7422568e3d3",
     "TITLE:v3:b39409b44a3582e2a9b703b27c8549cf2bd5953c39159678f395f6c49ccd3b13",
     "TITLE:v3:b41df60feab7442bbbc578af26b7f6ac17c3ea1ba567f4a0f93e8904199a188b",
     "TITLE:v3:b4f89a6bb323f80953724407eb32336270a2dce71486f47bcba58eb5b9830fc7",
@@ -241,6 +245,7 @@
     "TITLE:v3:b8e6badf4d47cb539f5dd2b572745e320cf24aaf31e82ee2c113175acec6c71b",
     "TITLE:v3:b9c7702a43bdae1fd96cfbecff41c2bd793ac4e91cc1cfe960868b9ab3ee0cee",
     "TITLE:v3:ba64ebb9ee1745748710494faaf64b22474a5a0c79a2b1c9fafe535e43300d36",
+    "TITLE:v3:bba74e9f59751fc573a12d9b511d61b612b91f18a12d755d83f18db4f99f22d1",
     "TITLE:v3:bc3e7a47c17af83a218c90941cd06354cdf790283496d28438287fd1d32ec74e",
     "TITLE:v3:c0215fdbfb85e80cdda11979c2294b092e12367b9e92cbc64a3ae4bf5734dde6",
     "TITLE:v3:c0aa7c588f3e3c90b490d43c6fee8f71496dbc4392fbd3eeb24076ab8d6bb5af",
@@ -336,6 +341,7 @@
     "eae0865ab6dec52b6a275483b60294eb155a48e5d12e9581a80a6b4b0d359788",
     "eb9ab7903dbfa2183bf78322fbe77b0d680942686f6e133570f328db9d5c0bd2",
     "ebe8afd3c8a6b8a30d1673bf96878814bf275472ef8472acc87a9aad496855d7",
+    "ed6b27aefa2583c1f58881733851061d9bd4fc132c91624df3ef6993402f8b0c",
     "ed9462ac55c022679020aff85ed86929eae080d47b768cb19395221b7ac35547",
     "eedb67fa656a30f71dcbe194e4fe51e35503d4fb1b35e6c232f12d47ccfba63f",
     "ef18b735f5cc322058bfa5ea9ef9b9b625dbe44deefd2d282c8a89725e4e511f",
@@ -837,6 +843,18 @@
     {
       "source": "khmer times",
       "title": "casino s licence revoked for livestreaming gambling"
+    },
+    {
+      "source": "kompas.com",
+      "title": "ditipu rp 320 juta oleh mantan kekasih wanita ini sebut ada 63 korban love scamming"
+    },
+    {
+      "source": "detikfinance",
+      "title": "ppatk ungkap duit hasil scam rp 1 t mengalir ke kripto detikfinance"
+    },
+    {
+      "source": "phnom penh post",
+      "title": "labour ministry releases list of licenced recruitment agencies warns of scams"
     }
   ]
 }
