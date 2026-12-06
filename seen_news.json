@@ -69,6 +69,7 @@
     "6583c461ea020efc2714575ebccfe819c1d6a6e115132ccfb02912e7b28735a3",
     "690d2d90b9d1604d266cb2b06836f952aba131fbed160d596e868c194f551fa6",
     "690e2d0104876bf37c9f9df561d1684fd782b51c7d140122e39f005e11e1a263",
+    "69dd5296f09642ae5b073a24fd1813d9a1ef460018674eecaf17a8d410b68d40",
     "6a63cd66047b5ba7ec409aa9f97baa16c58a61aef3e240d3943537da0e75c512",
     "6ac60865adbb38df6d2d4d384690363b364968deffa9bedb93e197ab82279c33",
     "6fe2f1cf584fecd105811686bbde435c7dc23a30eab0c72bcaf0b9593a61be0a",
@@ -194,6 +195,7 @@
     "TITLE:v3:5504bf4f1b3bfc2e249711900624e50b1247579f295250234276cd928410637e",
     "TITLE:v3:550f9db3d6189a4f04b25822601583ef647dda7a0bec88c104c167c964a9f151",
     "TITLE:v3:57f29eaf55f158bc8e620ecdaa80583813ee59b4a76024a9dd20f44cc4c21b14",
+    "TITLE:v3:5fe551411c0cb20ad58b979dd23c8320839bd3ed43aa1e5bed800cfb84457f91",
     "TITLE:v3:62505cfab1faae38bfc647bd489d0215685d8075af471d68f9b3b4e4aaca806a",
     "TITLE:v3:67d44fae5cf374a95f666a26f546d4c6fa896699361eb18184dc8ea553783db1",
     "TITLE:v3:6a196adddb64ad5deeba7992d85e7115361d68c2cdcf702631aadd7edb8b1302",
@@ -855,6 +857,10 @@
     {
       "source": "phnom penh post",
       "title": "labour ministry releases list of licenced recruitment agencies warns of scams"
+    },
+    {
+      "source": "cambodianess",
+      "title": "russian army and scam centers warning regarding online recruitment"
     }
   ]
 }
