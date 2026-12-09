@@ -64,6 +64,7 @@
     "5f4d8bfc1853979c046659d9209c214c98b82c26c84115adbb37226d404788f4",
     "6032e623b0acb147d692ce0d3881a47b5baefc21413c09faad470cd1567710df",
     "6226d6e9b1089e2a5e6a06243911b0a7dbf3944ae2f50e3fa57193e39db1bdff",
+    "622c9a64bb333180f5670bcb706fa2007828f1c0b637c597a742c11e3d3872e0",
     "62712e8a9487ed18348b8ddefea8cf218f671b41105c90f8c30ebe7ab8fb5475",
     "635c65b700c76cfc529dc145610215d6b1eeab5948e08e273ef65cb8cbfb6a07",
     "64f0b7b0355cb88ac041e90d0e82c8711079924ecc66aeb0d47f73868a627c49",
@@ -274,6 +275,7 @@
     "TITLE:v3:dc0d0810af9879ead58ecf72b3834bc523a01345f83c2e99a88ff98f6f8785e0",
     "TITLE:v3:dc60e7bdefeb728e40d956ddd31ce3eff4547d091c7036aee4cbcf2c13fc905e",
     "TITLE:v3:dfdb05c53354e99ff4b261d1e0dae26849880cc3de23a108da60347be198404c",
+    "TITLE:v3:e14e74550ffd7f8a9738119f014b56360b03fd7a4ba92d3c66c46cdd0318af74",
     "TITLE:v3:e30b4b540f3c9d56baeec68e716745c3edb6dd2462485d68404e4b9da172cc33",
     "TITLE:v3:e63ed489e00cc916690e82a1a1710d51b4c1cff5a854e8ec9d4e4ca5f3246859",
     "TITLE:v3:e9aafe476bb6f57d3dfce18f32048d8d34c37cedfac08960ecfe0eed84ec875e",
@@ -885,6 +887,10 @@
     {
       "source": "reuters",
       "title": "india markets regulator partners with whatsapp on investment scam alerts"
+    },
+    {
+      "source": "cnn indonesia",
+      "title": "whatsapp resmi rilis fitur scam alert ini cara aktifkannya"
     }
   ]
 }
