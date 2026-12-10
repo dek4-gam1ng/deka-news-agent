@@ -5,6 +5,7 @@
     "02dc25122dd5a890e5654a91b866566794d100850e810cadaae51749ef4296f4",
     "033baf3bc1249268a74b54f011c70c8ad658ebfe0275249a49b3b0dfb8e1f6bd",
     "040fcf4b17400038402d4da04fee40b6db2af9e2d4def7cd7357116d246697e2",
+    "065436ac1d62a0ddc0cf20c29dad4a706fa3beeaba7c81de5fb966f2f1049547",
     "08d75d4c5bb595bc3d0b16298b50a7447bef5eac8a2f0b342a96b47abfa58327",
     "096cfbcd74186d41da6267ef2ccb4443da2bd897c40ac96f67a956b25edea0ad",
     "0ab2425360db0bc2647996c54acce87b5d7ae3b7701324a77b94f7a60a8e33a9",
@@ -209,6 +210,7 @@
     "TITLE:v3:6bb367e399c7910e1aafe28cd1698268984e7de3738e87d6a0837ea396609104",
     "TITLE:v3:6e78ca5ea5c24915d4e83d058b93663a873f0ca6a154655605fcb4a47c636bcb",
     "TITLE:v3:6ef9585f1c612d0445a3da2a10d584ca360ca729ff8af5138d6afc628e7384ff",
+    "TITLE:v3:73636ab4f9e59b1d6a3ad8dfdf1038dee827714be1cdcab22108a4fb5fe7936e",
     "TITLE:v3:75ddea4ba19a65f32f5e35c145d503d86805e6ee32071a36404b55e0179f9241",
     "TITLE:v3:778bbd052f180be0809f27da46ffde7b0db61238fe9ebe2bf6a521e028fb8890",
     "TITLE:v3:77e8d1017ca627c77efe9883970bcfab67f510118d6d21c3da4da4f40e06968a",
@@ -891,6 +893,10 @@
     {
       "source": "cnn indonesia",
       "title": "whatsapp resmi rilis fitur scam alert ini cara aktifkannya"
+    },
+    {
+      "source": "reuters",
+      "title": "podcast fed rate hike saudi strike and scotus deportations case updated"
     }
   ]
 }
