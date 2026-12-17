@@ -11,6 +11,7 @@
     "0ab2425360db0bc2647996c54acce87b5d7ae3b7701324a77b94f7a60a8e33a9",
     "0bc60ee84d82f517bf08afc3e89d00742fe4efd4518aec5782da2122b45a5487",
     "0dc00ce34a917cadbf09f4f7978e865755bc38bb1b315706d994391fdfc63f7f",
+    "0f53536f89f9783c0ae27a6d4b1dabde8bdd48b76c924bf093e008a33e0e13c9",
     "0f8c4396665af46a8a0791a8b7e3aceeb7919ef5dca95a65e1b80b46dcf4f531",
     "13ecb728b73e825d86caf98622f26c122d7adc305c827daaea126b42453aed97",
     "143d44d6424c0d77e31f944a6848d9fcb971f572e5f7138af2ae96cb20b77de6",
@@ -203,6 +204,7 @@
     "TITLE:v3:3fff0694d377b90bdf7ce6fd913afd62a3df78df5c177991def75d99879aa62f",
     "TITLE:v3:41bfd51aa15f1b1022c83acb028ae3ecf960c7f729812598ede4614145ac96a1",
     "TITLE:v3:425d0c8c6d97c7f3820a6753257f3f557868b5fdc6f4399481c61eea091f4e95",
+    "TITLE:v3:43607d0e74c245db8a48649e8829efe4dcf269c2f909fecdea720a84b3cbeefa",
     "TITLE:v3:44641437e836e7624556dcb510897d23c5a625e96058e99af92c1023ca4fc98d",
     "TITLE:v3:46dff907f10188b82af7be94876011ddbb9a45db5a261d0abd9f64f13e882a02",
     "TITLE:v3:47f8ba7e6f07bb08268778fa3955dd02db229e653dae5a55e0eec7d753d53e64",
@@ -253,6 +255,7 @@
     "TITLE:v3:9f1d192de07d905d795a343c9daf5bbf47bb3bca7c18bb1d277c081e43261cda",
     "TITLE:v3:a0dea4399f97698a4bdd116591f1f9934b824e56468c84f25d6082855d8dba94",
     "TITLE:v3:a22b271f5e44ddc21c714ac4fa26c1dab372e4954602b411255fc588d1d8f259",
+    "TITLE:v3:a31cc063662cfc07f1827b6444884e39b741ca5dd2a22806953031eb4a104150",
     "TITLE:v3:a3725cae7e57e362efe008314ea173a73716b78516600e00de0347ff44f2f619",
     "TITLE:v3:a3fdd6b468c6220a0dc1c215fb681337ff709a9f14692944e02802de8eb70749",
     "TITLE:v3:a463a055c686cb4851f60051e74c6a267943e7f6be227f7a26b6028b3b2f3b39",
@@ -391,7 +394,8 @@
     "f6f1af2f5907ba48b74142872d9a6357d5fd8bd956b1042b12c695a6413593d0",
     "f8a4459252a72390174ebad936670a746d8632bba7e566c80b74bcbbfa9b4347",
     "f97dd1e2c12a2d7e5733fa9e0b98741d6841e25a9c818a7cf7d5df83b7695a04",
-    "fa764530632da550be12e8e188b378c5caebab17fb2dc604d1851dfe35db29b0"
+    "fa764530632da550be12e8e188b378c5caebab17fb2dc604d1851dfe35db29b0",
+    "fcebe987fd742e5689edc721631ec8d5d2f2873280e219fc6b363c14cc46272c"
   ],
   "titles": [
     {
@@ -969,6 +973,14 @@
     {
       "source": "antara news mataram",
       "title": "indonesia urges concrete asean cooperation to combat online scams"
+    },
+    {
+      "source": "khmer times",
+      "title": "cambodia raids more than 1 000 suspected online scam sites dismantles major syndicates"
+    },
+    {
+      "source": "camboja news",
+      "title": "over 1 000 online scam compounds busted in 17 months cambodian authorities"
     }
   ]
 }
