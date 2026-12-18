@@ -24,6 +24,8 @@ jobs:
               with urllib.request.urlopen(req, timeout=30) as res:
                   result = json.load(res)
           except urllib.error.HTTPError as exc:
+              body = exc.read().decode("utf-8", errors="replace").replace(key, "[REDACTED]")[:500]
+              print("Serper error detail:", body)
               raise SystemExit("Serper HTTP status: " + str(exc.code))
           items = result.get("organic")
           print("Serper connection: OK")
