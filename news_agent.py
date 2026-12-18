@@ -21,100 +21,99 @@ STATE = Path("seen_news.json")
 SEARCHES = [
     [
         "🇰🇭 Cambodia · Phnom Penh Post",
-        "site:phnompenhpost.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:phnompenhpost.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ],
     [
         "🇰🇭 Cambodia · Khmer Times",
-        "site:khmertimeskh.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:khmertimeskh.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ],
     [
         "🇰🇭 Cambodia · CamboJA",
-        "site:cambojanews.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:cambojanews.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ],
     [
         "🇰🇭 Cambodia · Cambodianess",
-        "site:cambodianess.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:cambodianess.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ],
     [
         "🇰🇭 Cambodia · VOA Khmer",
-        "site:khmer.voanews.com (casino OR scam OR \"scam center\" OR \"scam centre\" OR trafficking OR deportation) when:1d",
+        "site:khmer.voanews.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ],
     [
         "🇰🇭 Cambodia · RFA Cambodia",
-        "site:rfa.org/english/cambodia (casino OR scam OR \"scam center\" OR \"scam centre\" OR trafficking OR deportation) when:1d",
+        "site:rfa.org/english/cambodia (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ],
     [
         "🇰🇭 Cambodia · AKP (sumber resmi)",
-        "site:akp.gov.kh (casino OR scam OR \"online fraud\" OR trafficking OR deportation) when:1d",
+        "site:akp.gov.kh (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ],
     [
         "🇮🇩 Indonesia · ANTARA",
-        "site:antaranews.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:antaranews.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "id",
         "ID"
     ],
     [
         "🇮🇩 Indonesia · Kompas",
-        "site:kompas.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:kompas.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "id",
         "ID"
     ],
     [
         "🇮🇩 Indonesia · Tempo",
-        "site:tempo.co (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:tempo.co (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "id",
         "ID"
     ],
     [
         "🇮🇩 Indonesia · CNN Indonesia",
-        "site:cnnindonesia.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:cnnindonesia.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "id",
         "ID"
     ],
     [
         "🇮🇩 Indonesia · Detik",
-        "site:detik.com (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:detik.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "id",
         "ID"
     ],
     [
         "🇮🇩 Indonesia · Tirto",
-        "site:tirto.id (casino OR scam OR \"scam online\" OR trafficking) when:1d",
+        "site:tirto.id (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "id",
         "ID"
     ],
     [
         "🇮🇩 Indonesia · The Jakarta Post",
-        "site:thejakartapost.com (\"online gambling\" OR casino OR scam OR \"online fraud\" OR trafficking OR deportation) when:1d",
+        "site:thejakartapost.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "ID"
     ],
     [
         "🌏 Lintas negara · Reuters",
-        "site:reuters.com (\"online gambling\" OR casino OR scam OR \"online fraud\" OR trafficking OR deportation) when:1d",
+        "site:reuters.com (landaktoto OR madamtoto OR bonengjitu OR mbahpola OR \"lebah hk x mbahpola\") when:1d",
         "en",
         "KH"
     ]
 ]
 
 KEYWORDS = (
-    "online gambling", "casino", "scam online", "scam",
-    "scam center", "scam centre", "online fraud", "cyberfraud",
-    "deportation", "trafficking"
+    "landaktoto", "madamtoto", "bonengjitu", "mbahpola",
+    "lebah hk x mbahpola"
 )
 USER_AGENT = "DekaNewsResearch/1.0 (public RSS monitoring)"
 WIB = ZoneInfo("Asia/Jakarta")
